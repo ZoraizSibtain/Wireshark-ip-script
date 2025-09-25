@@ -1,0 +1,12 @@
+nrdp.ws.prod.cloud.netflix.com
+api-global.netflix.com
+logs.netflix.com
+preapp.prod.partner.netflix.net
+occ-0-999-444.1.nflxso.net
+nrdp.prod.cloud.netflix.com
+firetvcaptiveportal.com
+push.prod.netflix.com
+nrdp80-appboot.netflix.com
+occ.a.nflxso.net
+secure.netflix.com
+nrdp-ipv6.prod.ftl.netflix.com
